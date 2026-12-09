@@ -95,7 +95,7 @@ m.pf = struct('tau', 4.0, ...            % [s] correction time constant
 
 % ---------------- tracking / mode gains ----------------
 m.ctrl = struct('K_dist', 1.0, ...       % Goto_Start_Position distance gain
-                'K_yaw', 0.5, ...        % Goto_Start / Turning heading gain
+                'K_yaw', 0.3, ...        % Goto_Start / Turning heading gain
                 'K_px', 0.8, ...         % 'traj' Kx [1/s]
                 'K_py', 2, ...           % 'traj' Ky [rad/s/m]
                 'K_ptheta', 3.0, ...     % 'traj' Kth [1/s]
@@ -108,7 +108,7 @@ m.ctrl = struct('K_dist', 1.0, ...       % Goto_Start_Position distance gain
                 'stop_delay', 2.0);      % [s] Stop_Destination -> Stop Simulation delay
 
 % ---------------- PID3 (heading PID of Goto / Line; Turning uses turn_ctrl) ----------------
-m.pid3 = struct('P', 3, 'I', 0.5, 'D', 0, 'N', 100, 'lim', 0.5);
+m.pid3 = struct('P', 2, 'I', 0.5, 'D', 0, 'N', 100, 'lim', 0.5);
 
 % ---------------- PWM allocation (calc_pwm_v2, 'v3') ----------------
 %   ONE source for the per-track, per-direction deadband compensation [L_fwd L_rev R_fwd R_rev] us, used by

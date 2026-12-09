@@ -65,7 +65,7 @@ U.use_pos_filter = 1;
 U.tag_offset = [0.16425 -0.00129];
 
 %% 4. Speed limit (every mode; also the rabbit speed of the Line law 'traj')
-U.v_max_run = 0.15;       % [m/s]
+U.v_max_run = 0.080;       % [m/s]
 
 %% 5. Safety preset
 %   'test' = operator-supervised test (settings of runs 20261127_173447 / 174019):
